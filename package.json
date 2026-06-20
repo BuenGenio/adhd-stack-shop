@@ -12,6 +12,6 @@
   "description": "",
   "dependencies": {
     "stripe": "^20.4.0",
-    "wrangler": "^4.70.0"
+    "wrangler": "^4.103.0"
   }
 }
